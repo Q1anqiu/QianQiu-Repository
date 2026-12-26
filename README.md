@@ -1,2 +1,3 @@
 # QianQiu-s-Repository
-Student
+I'm a student 
+Nice to meet u
